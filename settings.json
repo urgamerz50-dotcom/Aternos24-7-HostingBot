@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "SL-SLAY.aternos.me:49879",
+    "port": 49879,
     "version": "",
     "try-creative": false
   },
