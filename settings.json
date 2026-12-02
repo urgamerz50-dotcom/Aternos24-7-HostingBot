@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "tokenmc2",
   "bot-account": {
-    "username": "imgonnacream",
+    "username": "tokenmc2",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "Tokenmc2.aternos.me",
+    "port": 25288,
     "version": "",
     "try-creative": false
   },
@@ -28,7 +28,7 @@
     },
     "chat-messages": {
       "enabled": true,
-      "repeat": true,
+      "repeat": false,
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
