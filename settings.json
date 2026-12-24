@@ -2,12 +2,12 @@
   "name": "AFK Bot",
   "bot-account": {
     "username": "imgonnacream",
-    "password": "",
+    "password": "sadlife0089",
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": "oreo.mcsh.gg",
+    "port": 25565,
     "version": "",
     "try-creative": false
   },
